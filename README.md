@@ -45,3 +45,4 @@
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harun-o-17bb49218/)
 [![Outlook](https://img.shields.io/badge/Outlook-00a4ef?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:harun.ozkan.tr@outlook.com)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mrharunozkan)
