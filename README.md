@@ -1,48 +1,70 @@
-<h1 align="center">Hi there, I'm Harun Özkan 👋</h1>
-
-<h3 align="center">Computer Engineer | Backend Developer & Data Analyst</h3>
+<h1 align="center">Hi there, I'm Harun Özkan! <img src="https://raw.githubusercontent.com/javascript-tutorial/en.javascript.info/master/1-js/05-data-types/01-number/wave.gif" width="30px"></h1>
 
 <p align="center">
-  I am a Computer Engineering graduate focusing on data analytics and backend development.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=25F720&center=true&vCenter=true&width=500&lines=Data+Analyst+%F0%9F%93%8A;RAG+%26+NLP+Developer+%F0%9F%A4%96;Backend+Engineer+%E2%9A%99%EF%B8%8F" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  🚀 <b>Computer Engineering graduate</b> dedicated to building data-driven systems, advanced NLP pipelines, and production-ready RAG applications. Welcome to my digital space!
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/harun-o-17bb49218/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:harun.ozkan.tr@outlook.com"><img src="https://img.shields.io/badge/Outlook-00a4ef?style=for-the-badge&logo=microsoft-outlook&logoColor=white" /></a>
+  <a href="https://medium.com/@mrharunozkan"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /></a>
 </p>
 
 ---
 
-### 🛠️ Tech Stack
+### 🧬 What I Do & What I Build
 
-**Languages:**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-
-**Backend & Frameworks:**
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
-
-**Databases & Cloud:**
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-
-**Tools & Infrastructure:**
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+* **🧠 Advanced RAG & NLP Architectures:** Designing end-to-end Retrieval-Augmented Generation (RAG) pipelines, working with text embeddings, Transformer attention mechanisms, sentiment analysis, and optimizing architectures using LLMs like GPT-4o-mini.
+* **💾 Vector Databases & Production Infrastructure:** Migrating relational ecosystems to robust, scalable vector solutions using **PostgreSQL** and **Supabase (pgvector)** for efficient semantic search.
+* **🌐 Web Scraping & Data Extraction:** Building automated, efficient parsers and scrapers with advanced automation tools like **Playwright** and **BeautifulSoup** to ingest and process raw HTML content.
+* **⚡ Modern Backend Development:** Developing and optimizing fast, scalable APIs with **FastAPI** and **Flask**, complemented by dynamic data dashboards using **Streamlit**.
 
 ---
 
-### 📈 GitHub Stats
+### 🔥 My Tech Universe
+
+<table>
+  <tr>
+    <td align="center" width="25%"><b>Languages</b></td>
+    <td align="center" width="25%"><b>AI, RAG & Backend</b></td>
+    <td align="center" width="25%"><b>Databases & Vector</b></td>
+    <td align="center" width="25%"><b>Tools & Infrastructure</b></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=py,sql,kotlin,c" alt="Languages" /><br>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=fastapi,flask,streamlit" alt="Backend & AI" />
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=postgres,supabase,firebase" alt="Databases" />
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=docker,git,linux,postman" alt="Tools" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hrnozkn1&show_icons=true&theme=transparent&hide_border=true" alt="Harun's GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hrnozkn1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hrnozkn1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Harun's GitHub stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hrnozkn1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
 </p>
 
 ---
 
-### 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harun-o-17bb49218/)
-[![Outlook](https://img.shields.io/badge/Outlook-00a4ef?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:harun.ozkan.tr@outlook.com)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mrharunozkan)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=120&section=footer" />
+</p>
